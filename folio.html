@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prortfolio</title>
+    <link rel="stylesheet" href="folio.css">
+</head>
+<body>
+     <header class="navbar glass">
+    <div class="container nav-inner">
+      <h1 class="logo"><span class="accent">&lt;</span>Satish<span class="accent">/&gt;</span></h1>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
+      <button id="hamburger" class="icon-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ========== my self details ========== -->
+  <section id="home" class="hero">
+    <canvas id="blob-canvas" aria-hidden="true"></canvas>
+
+    <div class="container hero-content">
+      <h2 class="hero-title">
+        Hello, I’m <span class="gradient-text">Seepana Satish</span>
+      </h2>
+      <p class="hero-subtitle">MERN Full Stock Developer &amp; Creative Developer</p>
+      <a href="#projects" class="btn primary-btn">See My Work ↓</a>
+    </div>
+
+    <svg class="hero-wave" viewBox="0 0 1440 320">
+      <path fill="var(--bg)" d="M0,256L80,229.3C160,203,320,149,480,154.7C640,160,800,224,960,229.3C1120,235,1280,181,1360,154.7L1440,128V320H0Z"></path>
+    </svg>
+  </section>
+
+  <!-- ========== details ========== -->
+  <section id="about" class="section reveal">
+    <div class="container grid-2">
+      <img src="avatar.jpg" alt="Satish portrait" class="avatar fancy-border" />
+      <div>
+        <h3>About Me</h3>
+        <p>
+            I’ve completed my <strong>Master’s in Electrical Engineering</strong>,
+             specializing in areas such as control Systems. During my academic journey,
+              I developed a strong interest in artificial intelligence and 
+              its applications in healthcare. My major project&nbsp;<em>Pneumonia Detection</em> 
+              achieved <strong>93 % accuracy</strong>
+             using a deep learning approach combining CNN, ANN, and VGG16 architectures.
+        </p>
+        <p>
+          When not coding, I explore generative play games, reading Novels.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Projects Details ========== -->
+  <section id="projects" class="section reveal">
+    <div class="container">
+      <h3>Highlighted Projects</h3>
+
+      <div class="projects-grid">
+        <article class="project-card glass">
+          <img src="https://static.wixstatic.com/media/90b6f2_f5931c1ef3e540a6b90207f92170e1ab~mv2.png/v1/fill/w_2240,h_1260,al_c/Pneumonia%20Detection%20-%20Codersarts%20AI%20Project.png" alt="Project screenshot" />
+          <div class="project-info">
+            <h4>Pneumonia Detector</h4>
+            <p>CNN + VGG16 + ANN ensemble that classifies X‑ray images with 93 % accuracy.</p>
+            <a href="https://colab.research.google.com/drive/1-pGs9KAM2QKN-ZsISR09hFlyMq_DE95k#scrollTo=i7JjeRvyNMud" 
+            class="project-link">View Code →</a>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <img src="https://th.bing.com/th/id/R.8c4011c67907dafafc6005f2ee55e300?rik=Vi2jciKx4c68Sw&riu=http%3a%2f%2fdemonisblack.com%2fcode%2f2016%2fguessnumber%2fgame%2fshare.jpg&ehk=72%2fDtm8m1Pqs1GdJlMbXB6XNKfkbrDPo%2fBwXctqMr1A%3d&risl=&pid=ImgRaw&r=0" alt="Project screenshot" />
+          <div class="project-info">
+            <h4>Build Your Own Static Websites</h4>
+        <p>Designed and developed a responsive personal portfolio website using HTML,
+            CSS, and JavaScript. 
+            Implemented a clean and modern design with a focus on user experience. Deployed the
+            website using GitHub Pages, demonstrating proficiency in Git and web hosting.
+             Optimized website performance for
+            fast loading times. HTML, CSS, JavaScript, GitHub Pages.
+        </p>
+            <a href="D:\gitproject\numGuessGame\guess.html" class="project-link">Live Demo →</a>
+          </div>
+        </article>
+
+        <article class="project-card glass">
+          <img src="https://static.vecteezy.com/system/resources/previews/021/040/389/non_2x/to-do-list-icon-vector.jpg" alt="Project screenshot" />
+          <div class="project-info">
+            <h4>Build Your Own Dynamic Websites</h4>
+            <p>Designed and developed a responsive portfolio website with a mobile
+            first approach. Implemented CSS media queries and a flexible grid system 
+            to achieve optimal viewing on various
+            devices. Optimized images and code for fast loading times on mobile networks.
+             Conducted thorough cross-browser
+            and cross-device testing to ensure consistent user experience.HTML, CSS, JavaScript, Responsive Design.</p>
+            <a href="file:///D:/gitproject/ToDoList/dolist.html" class="project-link">View Code →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Skills Section ========== -->
+  <section id="skills" class="section reveal">
+    <div class="container">
+      <h3>Core Skills</h3>
+      <ul class="skills-list">
+        <li>Python</li>
+        <li>OOPs</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Bootstrap</li>
+        <li>SQL/PL/SQL</li>
+        <li>JavaScript</li>
+        <li>Express.JS</li>
+        <li>React.JS</li>
+        <li>Node.jS</li>
+        <li>MongoDB</li>
+        <li>Git &amp; GitHub</li>
+        <li>Docker</li>
+      </ul>
+    </div>
+  </section>
+  <section id="resume" class="section reveal">
+    <div class="container">
+      <h3>Resume</h3>
+      <!-- Download button -->
+      <a href="https://drive.google.com/file/d/18p0-wT5Z9Sy-evNGty7doXM6dxzICOe6/view?usp=sharing" 
+      target="_blank" class="btn primary-btn" style="margin-bottom:1rem;">
+        Download PDF
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== Contact Section ========== -->
+  <section id="contact" class="section reveal">
+    <div class="container contact-inner glass">
+      <h3>Let’s Talk</h3>
+      <p>If you have an opportunity or just want to say Hi, drop me a message!</p>
+      <a href="mailto:seepanasatish187@gmail.com" class="btn secondary-btn">Send Email</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Satish Kumar </p>
+    <script src="folio.js"></script>
+  </footer>
+</body>
+</html>
